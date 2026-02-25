@@ -9,7 +9,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na Estácio, focado em m
 
 - 🔭 Atualmente trabalhando no projeto: **Super Trunfo em C**.
 - 🌱 Aprendendo: **C, Estruturas de Dados e Lógica Avançada**.
-- 🎯 Foco futuro: **JavaScript, React e Node.js**.
+- 🎯 Foco futuro: **JavaScript, html, React e Node.js**.
 - 🐠 Hobby: FpsPlayer, motoqueiro nas horas vagas e aquarista dedicado.
 
 ### 🛠 Tecnologias e Ferramentas
@@ -30,4 +30,5 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na Estácio, focado em m
 ---
 
 ### 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)]([LINK-DO-SEU-LINKEDIN](https://www.linkedin.com/in/jos%C3%A9-lucas-santana-254977116/))
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jos%C3%A9-lucas-santana-254977116/)
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucassantana95-Dev)
